@@ -154,6 +154,8 @@ An animation of Dr. Stone also showed me a similar idea.
 
 >> ○ It's also related to the SETI project.
 
+> ○ Or, an attempt to prepare for the possibility of AI hijacking the internet.
+
 <br>
 
 #### Mission 4. Accelerating knowledge acquisition

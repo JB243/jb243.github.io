@@ -1,0 +1,468 @@
+---
+layout: post
+title: "Solutions to the 41st Korean Undergraduate Mathematics Competition, Division II"
+date: 2024-03-16 21:31:00 +0900
+math: true
+lang: en
+---
+
+**41st Korean Undergraduate Mathematics Competition · Division II**  
+Saturday, November 11, 2023, 10:30 a.m. to 1:30 p.m.
+
+[Official solutions from the Korean Mathematical Society](https://www.kms.or.kr/board/list.html?num=23899&start=15&sort=top%20desc,%20reg_dt%20desc&code=conf12&tcode=&key=&keyword=) · [Solutions to past competitions](https://nate9389.tistory.com/2185) · [Original Korean post](https://nate9389.tistory.com/2170)
+
+## Problem 1. Projecting a region of the unit sphere
+
+Consider the following region on the unit sphere in three-dimensional space.
+
+$$
+D=\left\{(x,y,z)\in\mathbb R^3 \,\middle|\,
+x^2+y^2+z^2=1,\quad x,y\ge 0,\quad
+\frac12\le z\le\frac{\sqrt 3}{2}\right\}.
+$$
+
+A point light source at $(0,0,1)$ projects $D$ onto the $xy$-plane. Find the ratio of the area of the projection to the surface area of $D$.
+
+### Solution
+
+<!-- Insert the illustration for Problem 1 here. Show the spherical band, the part in the first quadrant, and the light source at the north pole. -->
+
+[View the 3D model by clicking the first illustration in the original solution.](https://nate9389.tistory.com/2170#:~:text=3D)
+
+Let $\phi$ be the latitude measured from the $xy$-plane and $\theta$ the azimuth. A point of $D$ has coordinates
+
+$$
+(x,y,z)=(\cos\phi\cos\theta,\cos\phi\sin\theta,\sin\phi),
+\qquad
+\frac{\pi}{6}\le\phi\le\frac{\pi}{3},\quad
+0\le\theta\le\frac{\pi}{2}.
+$$
+
+At latitude $\phi$, the circle parallel to the equator has radius $\cos\phi$. The surface area is therefore
+
+$$
+\operatorname{Area}(D)
+=\int_{\pi/6}^{\pi/3}\int_0^{\pi/2}
+\cos\phi\,d\theta\,d\phi
+=\frac{\pi}{4}(\sqrt 3-1).
+$$
+
+The ray from the light source through this point is
+
+$$
+\bigl(t\cos\phi\cos\theta,\ t\cos\phi\sin\theta,\
+1+t(\sin\phi-1)\bigr),\qquad t\ge 0.
+$$
+
+It meets the $xy$-plane at $t=1/(1-\sin\phi)$. The projected point is
+
+$$
+(x^*,y^*,z^*)=
+\left(\frac{\cos\phi\cos\theta}{1-\sin\phi},
+\frac{\cos\phi\sin\theta}{1-\sin\phi},0\right).
+$$
+
+The projection preserves the azimuth, and the distance from the origin increases with latitude because
+
+$$
+r(\phi)=\frac{\cos\phi}{1-\sin\phi},
+\qquad
+r'(\phi)=\frac{1}{1-\sin\phi}>0.
+$$
+
+The extreme radii are
+
+$$
+r\left(\frac{\pi}{6}\right)=\sqrt 3,\qquad
+r\left(\frac{\pi}{3}\right)=\frac{1}{2-\sqrt 3}=2+\sqrt 3.
+$$
+
+Thus the projected region $D^*$ is a quarter of an annulus. Its area is
+
+$$
+\operatorname{Area}(D^*)
+=\frac{\pi}{4}\left((2+\sqrt 3)^2-3\right)
+=\frac{\pi}{4}(4+4\sqrt 3).
+$$
+
+Dividing the two areas gives
+
+$$
+\boxed{\frac{\operatorname{Area}(D^*)}{\operatorname{Area}(D)}
+=\frac{4+4\sqrt 3}{\sqrt 3-1}=4(2+\sqrt 3)}.
+$$
+
+## Problem 2. A differential equation with a square root
+
+Find the function $y=y(x)$ on the open interval $(1/e,e)$ satisfying
+
+$$
+xy'=\sqrt{x^2-y^2}+y,\qquad -x<y<x,\qquad y(1)=\frac12.
+$$
+
+### Solution
+
+Set $u=y/x$. Since $x>0$ and $-1<u<1$, substituting $y=xu$ gives
+
+$$
+u+xu'=\sqrt{1-u^2}+u
+\quad\Longrightarrow\quad
+\frac{du}{\sqrt{1-u^2}}=\frac{dx}{x}.
+$$
+
+Integrating from $1$ to $x$ and using $u(1)=1/2$, we obtain
+
+$$
+\int_{1/2}^{y(x)/x}\frac{du}{\sqrt{1-u^2}}
+=\int_1^x\frac{dt}{t}.
+$$
+
+With $u=\sin\theta$, the left side becomes $\arcsin(y(x)/x)-\pi/6$. Hence
+
+$$
+\arcsin\left(\frac{y(x)}{x}\right)=\frac{\pi}{6}+\ln x.
+$$
+
+For $1/e<x<e$, the angle on the right lies strictly between $-\pi/2$ and $\pi/2$. Its cosine is positive throughout the interval, so taking the sine gives a solution satisfying the original square root and the strict inequalities.
+
+$$
+\boxed{y(x)=x\sin\left(\frac{\pi}{6}+\ln x\right)}.
+$$
+
+## Problem 3. A sixteenth derivative at the origin
+
+Let $f(x)=e^{x^8}\sec(x^4)$. Find
+
+$$
+\frac{f^{(16)}(0)}{16!},
+$$
+
+where $f^{(n)}$ denotes the $n$th derivative of $f$.
+
+### Solution
+
+Write $g(x)=e^{x^8}$ and $h(x)=\sec(x^4)$. By the general product rule,
+
+$$
+f^{(16)}(x)=\sum_{k=0}^{16}\binom{16}{k}
+g^{(k)}(x)h^{(16-k)}(x).
+$$
+
+The Maclaurin expansion of the exponential gives
+
+$$
+g(x)=1+x^8+\frac{x^{16}}{2!}+\frac{x^{24}}{3!}+\cdots.
+$$
+
+Thus, among the derivatives of order at most $16$, the only nonzero values at the origin are
+
+$$
+g(0)=1,\qquad g^{(8)}(0)=8!,\qquad g^{(16)}(0)=\frac{16!}{2}.
+$$
+
+To expand the other factor, write $s(t)=\sec t$. Using $s'=s\tan t$ and $(\tan t)'=s^2$, we find
+
+$$
+\begin{aligned}
+s''&=s\tan^2t+s^3,\\
+s'''&=s\tan^3t+5s^3\tan t,\\
+s^{(4)}&=s\tan^4t+18s^3\tan^2t+5s^5.
+\end{aligned}
+$$
+
+At $t=0$, the first and third derivatives vanish, while $s''(0)=1$ and $s^{(4)}(0)=5$. Consequently,
+
+$$
+\begin{aligned}
+\sec t&=1+\frac{t^2}{2!}+\frac{5t^4}{4!}+\cdots,\\
+\sec(x^4)&=1+\frac{x^8}{2!}+\frac{5x^{16}}{4!}+\cdots.
+\end{aligned}
+$$
+
+Only the terms with $k=0,8,16$ contribute to the product rule at the origin.
+
+$$
+\begin{aligned}
+f^{(16)}(0)
+&=\frac{5}{4!}\,16!+\binom{16}{8}8!\,\frac{8!}{2!}+\frac{16!}{2}\\
+&=16!\left(\frac{5}{24}+\frac12+\frac12\right).
+\end{aligned}
+$$
+
+Equivalently, the three terms in parentheses give the coefficient of $x^{16}$ in the product of the two series. Thus
+
+$$
+\boxed{\frac{f^{(16)}(0)}{16!}=\frac{29}{24}}.
+$$
+
+## Problem 4. Positivity of two-by-two minors
+
+Let $A=(a_{ij})$ be a real $2\times n$ matrix with $n\ge 4$. For each ordered pair of distinct indices $p,q\in\{1,\ldots,n\}$, define
+
+$$
+f(p,q)=\det\begin{pmatrix}
+a_{1p}&a_{1q}\\
+a_{2p}&a_{2q}
+\end{pmatrix}.
+$$
+
+**(a)** For pairwise distinct indices $p,q,r,s$, prove that
+
+$$
+f(p,q)f(r,s)=f(r,q)f(p,s)+f(s,q)f(r,p).
+$$
+
+**(b)** Suppose that $f(1,q)>0$ and $f(q-1,q)>0$ for every $2\le q\le n$. Prove that $f(p,q)>0$ whenever $1\le p<q\le n$.
+
+### Solution
+
+**(a)** Write $x_j=a_{1j}$ and $y_j=a_{2j}$. Then $f(p,q)=x_py_q-y_px_q$. Expanding the two products on the right gives
+
+$$
+\begin{aligned}
+f(r,q)f(p,s)
+&=x_ry_qx_py_s-y_rx_qx_py_s\\
+&\quad-x_ry_qy_px_s+y_rx_qy_px_s,\\
+f(s,q)f(r,p)
+&=x_sy_qx_ry_p-y_sx_qx_ry_p\\
+&\quad-x_sy_qy_rx_p+y_sx_qy_rx_p.
+\end{aligned}
+$$
+
+The second and third terms of the first expansion cancel the fourth and first terms of the second expansion, respectively. The four remaining terms factor as
+
+$$
+(x_py_q-y_px_q)(x_ry_s-y_rx_s)=f(p,q)f(r,s).
+$$
+
+**(b)** Following the official solution, we induct on the larger index $q$. The hypotheses cover every pair with $q\le 3$. For $q=4$, the only pair left to check is $(2,4)$.
+
+By part (a) and the identity $f(i,j)=-f(j,i)$,
+
+$$
+\begin{aligned}
+f(1,3)f(2,4)
+&=f(2,3)f(1,4)+f(4,3)f(2,1)\\
+&=f(2,3)f(1,4)+f(3,4)f(1,2).
+\end{aligned}
+$$
+
+Every factor except $f(2,4)$ is known to be positive. Thus $f(2,4)>0$.
+
+<!-- Insert the illustration for Problem 4 here. Figure 4a. A quadrilateral labeled 1, 2, 3, 4 counterclockwise from the upper left, with both diagonals dashed. -->
+
+Assume the claim holds for all pairs with larger index at most $q$, where $4\le q<n$. The hypotheses already cover $(1,q+1)$ and $(q,q+1)$. For $1<p<q$, apply part (a) to obtain
+
+$$
+f(p,q+1)f(1,q)
+=f(1,q+1)f(p,q)+f(q,q+1)f(1,p).
+$$
+
+The induction hypothesis gives $f(p,q)>0$. All the other factors on the right are positive by assumption. Dividing by $f(1,q)>0$ gives $f(p,q+1)>0$, completing the induction.
+
+<!-- Insert the illustration for Problem 4 here. Figure 4b. The same quadrilateral labeled 1, p, q, q+1 counterclockwise from the upper left, with both diagonals dashed. -->
+
+## Problem 5. Making a matrix invertible by changing its diagonal
+
+Let $A$ be a real $n\times n$ matrix. Prove that there exists a diagonal matrix
+
+$$
+D=\operatorname{diag}(d_1,\ldots,d_n),\qquad d_i\in\{-1,1\},
+$$
+
+such that $\det(A+D)\ne 0$.
+
+### Solution
+
+Following the official solution, we use induction on $n$. For $n=1$, write $A=(a)$. At least one of $a+1$ and $a-1$ is nonzero.
+
+Now suppose the statement holds for matrices of size $n-1$. Write
+
+$$
+A=\begin{pmatrix}
+A_{11}&A_{12}\\
+A_{21}&a
+\end{pmatrix},
+$$
+
+where $A_{11}$ is an $(n-1)\times(n-1)$ matrix and $a\in\mathbb R$. By induction, there is a diagonal matrix $E'$ with diagonal entries in $\{-1,1\}$ such that
+
+$$
+\det(A_{11}+E')\ne 0.
+$$
+
+Set $C=A_{11}+E'$. The only remaining choice is the sign of the last diagonal entry. Expanding along the last row gives
+
+$$
+\begin{aligned}
+&\det\begin{pmatrix}C&A_{12}\\ A_{21}&a+1\end{pmatrix}
+-\det\begin{pmatrix}C&A_{12}\\ A_{21}&a-1\end{pmatrix}\\
+&\qquad=2\det C\ne 0.
+\end{aligned}
+$$
+
+The two determinants cannot both vanish. Choose the sign that gives a nonzero determinant and take $D=\operatorname{diag}(E',\pm 1)$ with that sign.
+
+## Problem 6. A race up twelve steps
+
+Players $A$ and $B$ start at the foot of a staircase with twelve steps. They take turns rolling a fair twelve-sided die numbered from $1$ to $12$. The first player to reach the top wins.
+
+- On $A$’s turn, a multiple of $4$ lets $A$ climb four steps.
+- On $B$’s turn, a multiple of $6$ lets $B$ climb six steps.
+- On any other roll, neither player moves.
+
+Player $A$ rolls first. What is the probability that $A$ wins if the players keep alternating turns until someone reaches the top?
+
+### Solution
+
+Write $(a,b)$ for the players’ positions. We can skip rolls on which neither player moves, provided we keep track of whose turn comes next.
+
+**When $A$ rolls first from the current position.** The probability that $A$ moves on a single roll is $3/12=1/4$, and the corresponding probability for $B$ is $2/12=1/6$. If both miss, the game returns to the same position with $A$ to roll. The probability of this is
+
+$$
+r=\frac34\cdot\frac56=\frac58.
+$$
+
+Summing over the possible numbers of unsuccessful rounds, we get
+
+$$
+\Pr(A\text{ moves next}\mid A\text{ rolls first})
+=\frac14(1+r+r^2+\cdots)
+=\frac{1/4}{1-5/8}=\frac23.
+$$
+
+Thus the next position is $(a+4,b)$ with probability $2/3$ and $(a,b+6)$ with probability $1/3$.
+
+**When $B$ rolls first from the current position.** For $A$ to move next, $B$ must first miss. The probability is therefore
+
+$$
+\Pr(A\text{ moves next}\mid B\text{ rolls first})
+=\frac56\cdot\frac23=\frac59.
+$$
+
+The probability that $B$ moves next is $1-5/9=4/9$.
+
+<!-- Insert the illustration for Problem 6 here. Draw the game states with A's steps along the rows and B's steps down the columns. Highlight transitions where B rolls first in orange. Stop each path as soon as either player reaches 12. -->
+
+After each successful roll, the other player rolls first from the new position. For $A$ to win, $A$ must move three times before $B$ moves twice. The last move must be $A$’s, so there are exactly four winning paths.
+
+| Path | Successive positions | Probability |
+| --- | --- | --- |
+| 1 | $(0,0)\to(4,0)\to(8,0)\to(12,0)$ | $\frac23\cdot\frac59\cdot\frac59=\frac{50}{243}$ |
+| 2 | $(0,0)\to(4,0)\to(8,0)\to(8,6)\to(12,6)$ | $\frac23\cdot\frac59\cdot\frac49\cdot\frac23=\frac{80}{729}$ |
+| 3 | $(0,0)\to(4,0)\to(4,6)\to(8,6)\to(12,6)$ | $\frac23\cdot\frac49\cdot\frac23\cdot\frac59=\frac{80}{729}$ |
+| 4 | $(0,0)\to(0,6)\to(4,6)\to(8,6)\to(12,6)$ | $\frac13\cdot\frac23\cdot\frac59\cdot\frac59=\frac{50}{729}$ |
+
+Adding these four probabilities gives
+
+$$
+\Pr(A\text{ wins})=\frac{50}{243}+\frac{80}{729}
++\frac{80}{729}+\frac{50}{729}=\boxed{\frac{40}{81}}.
+$$
+
+## Problem 7. Integer coefficients of a fourth root
+
+The sequence $(a_n)_{n\ge 0}$ is defined by
+
+$$
+\sqrt[4]{\frac{1+4x}{1-4x}}
+=\sum_{n=0}^{\infty}a_nx^n,\qquad |x|<\frac14.
+$$
+
+Prove that $a_n$ is a nonnegative integer for every $n\ge 0$.
+
+### Solution
+
+**Step 1. Determine the possible denominators.**
+
+Let $F(x)$ denote the function on the left. Since $F^{(n)}(0)=n!a_n$, the Taylor coefficients are unique. Expanding the two factors separately gives
+
+$$
+\begin{aligned}
+(1+4x)^{1/4}&=\sum_{k=0}^\infty\binom{1/4}{k}(4x)^k,\\
+(1-4x)^{-1/4}&=\sum_{j=0}^\infty\binom{-1/4}{j}(-4x)^j.
+\end{aligned}
+$$
+
+Multiplying the series and collecting the coefficient of $x^n$ yields
+
+$$
+a_n=\sum_{k=0}^n
+\binom{1/4}{k}4^k
+\binom{-1/4}{n-k}(-4)^{n-k}.
+$$
+
+Each factor in this sum has a denominator that is a power of $2$ when written in lowest terms. For example,
+
+$$
+4^3\binom{1/4}{3}=\frac{1\cdot(-3)\cdot(-7)}{3!}=\frac72.
+$$
+
+In general, the two kinds of factors have the form
+
+$$
+4^k\binom{1/4}{k}=\frac{\prod_{j=0}^{k-1}(1-4j)}{k!},
+\qquad
+(-4)^k\binom{-1/4}{k}=\frac{\prod_{j=0}^{k-1}(1+4j)}{k!}.
+$$
+
+Fix an odd prime $p$. For each $r\ge 1$, the step size $\pm4$ is relatively prime to $p^r$. Thus every block of $p^r$ consecutive factors in either numerator contains exactly one multiple of $p^r$. Among the first $k$ factors, at least $\lfloor k/p^r\rfloor$ are multiples of $p^r$.
+
+Summing over $r$ shows that the numerator contains at least as many factors of $p$ as $k!$ does. All odd prime factors of the denominator cancel. Sums and products preserve this property, so the reduced denominator of $a_n$ is a power of $2$, possibly $1$.
+
+**Step 2. Derive a recurrence and prove positivity.**
+
+We have $a_0=F(0)=1$. Logarithmic differentiation gives
+
+$$
+\frac{F'(x)}{F(x)}
+=\frac14\left(\frac{4}{1+4x}+\frac{4}{1-4x}\right)
+=\frac{2}{1-16x^2}.
+$$
+
+Consequently,
+
+$$
+(1-16x^2)\sum_{n=1}^\infty na_nx^{n-1}
+=2\sum_{n=0}^\infty a_nx^n.
+$$
+
+The constant terms give $a_1=2a_0=2$. Comparing coefficients of $x^n$ for $n\ge 1$ gives
+
+$$
+(n+1)a_{n+1}=16(n-1)a_{n-1}+2a_n.
+$$
+
+Since $a_0$ and $a_1$ are positive, the recurrence shows by induction that every $a_n$ is positive.
+
+**Step 3. Prove integrality for odd and even indices.**
+
+We prove the stronger statement that every $a_n$ with $n\ge 1$ is an even integer. The base case is $a_1=2$. Assume the claim holds for all positive indices smaller than the index under consideration.
+
+For an **odd index** $2k+1$ with $k\ge 1$, the recurrence gives
+
+$$
+(2k+1)a_{2k+1}=16(2k-1)a_{2k-1}+2a_{2k}.
+$$
+
+The right side is an even integer. Thus the reduced denominator of $a_{2k+1}$ divides the odd number $2k+1$. By Step 1 it is also a power of $2$, so it must be $1$. Dividing an even integer by an odd divisor leaves an even integer.
+
+For an **even index** $2k$ with $k\ge 1$, the recurrence would require division by an even number. Instead, use the symmetry of the generating function.
+
+$$
+F(x)F(-x)=1.
+$$
+
+Equating the coefficient of $x^{2k}$ to zero and using $a_0=1$ gives
+
+$$
+2a_{2k}=-\sum_{j=1}^{2k-1}(-1)^j a_j a_{2k-j}.
+$$
+
+Both factors in each product on the right are even integers by induction. Every product is therefore divisible by $4$, so $a_{2k}$ is an even integer as well.
+
+This completes the induction. Together with $a_0=1$ and positivity from Step 2, it proves that
+
+$$
+\boxed{a_n\in\mathbb Z_{\ge 0}\quad\text{for every }n\ge 0}.
+$$

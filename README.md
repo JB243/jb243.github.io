@@ -362,6 +362,8 @@ An animation of Dr. Stone also showed me a similar idea.
 
 <br>
 
+>> ○ _In 2026, people started to call it recursive self-improvement, or RSI._
+
 > ○ **Method 2.** An idea to back up postings periodically through crawling ([link](https://jb243.github.io/pages/366)) (<span style="color:green">complete</span>)
 
 > ○ **Method 3.** An idea for LLM-based AI assistant to automatically reflect on foreign language platforms hosted on GitHub as soon as certain posts are newly created or updated (<span style="color:orange">in progress</span>) **:** Refer to the [translation project](#5-initiative-4-publication-project-complete) here. 

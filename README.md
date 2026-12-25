@@ -655,26 +655,6 @@ An animation of Dr. Stone also showed me a similar idea.
 
 >> <span style="color:green">✓</span> [My project related to Tistory](https://jb243.github.io/pages/366)
 
->> <span style="color:green">✓</span> [My projects related to AI](https://jb243.github.io/pages/2379)
-
->> <span style="color:green">✓</span> Various types of converters: [USD ↔︎ KRW](https://nate9389.tistory.com/2368#footnote_link_67_57), [Decimal ↔︎ Hexadecimal](https://nate9389.tistory.com/2368#footnote_link_67_60), [Time Zone Conversion](https://nate9389.tistory.com/2368#footnote_link_67_61), [Meter ↔︎ Feet](https://nate9389.tistory.com/2368#footnote_link_67_63), [Kg ↔︎ Pound](https://nate9389.tistory.com/2368#footnote_link_67_63), [Celsius ↔︎ Fahrenheit](https://nate9389.tistory.com/2368#footnote_link_67_63)
-
->> <span style="color:red">✗</span> A program that automatically shuffles tarot cards (planned)
-
->> <span style="color:red">✗</span> Web-based MBTI test (planned)
-
->> <span style="color:red">✗</span> A program that explains history on a 4D map (planned)
-
->> <span style="color:red">✗</span> Program for calculating the timing requirements of patents (planned)
-
->> <span style="color:red">✗</span> UI for LLM (e.g., ChatGPT) models via toolbar (planned)
-
->> <span style="color:red">✗</span> Plastic Surgery Simulator (planned)
-
->> <span style="color:red">✗</span> Free Bulletin Board (planned)
-
->> <span style="color:red">✗</span> Sudoku Puzzle Generator (Planned)
-
 <br>
 
 #### 6-7. Database on a Blog (<span style="color:red">not started</span>)

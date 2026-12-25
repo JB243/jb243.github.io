@@ -645,7 +645,7 @@ An animation of Dr. Stone also showed me a similar idea.
 
 <br>
 
-#### 6-6. Simple apps on a blog (<span style="color:orange">in progress</span>)
+#### 6-6. Simple apps on a blog (<span style="color:green">complete</span>)
 
 > ○ First of all, I plan to install a simple app on my blog.
 

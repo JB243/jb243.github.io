@@ -441,7 +441,17 @@ An animation of Dr. Stone also showed me a similar idea.
 
 ## 3. Initiative 2. Image generation plan (<span style="color:orange">in progress</span>)
 
-#### 3-1. 3D Images as contents (<span style="color:orange">in progress</span>)
+#### 3-1. Developing Multimodal Models from Scratch
+
+> ○ Linked variational autoencoders (🤗 [Github](https://github.com/CM-Compbio-Group/COMPOSITION), <span style="color: #ffffff; background-color: #ee2323; font-family: Times New Roman;"><b>►</b></span> [Video](https://www.youtube.com/watch?v=z2k0jfgJAk0))
+
+> ○ Single-cell foundation model (📎 [ref](https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202513210), 🤗 [Github](https://github.com/portrai-io/CELLama), <span style="color: #ffffff; background-color: #ee2323; font-family: Times New Roman;"><b>►</b></span> [Video](https://www.youtube.com/watch?v=z6sUrDPLYR4))
+
+> ○ Vision-Gene-Laguage (VGL) multimodal model (📎 [ref](https://aacrjournals.org/cancerres/article/86/7_Supplement/2754/778628))
+
+<br>
+
+#### 3-2. 3D Images as contents (<span style="color:orange">in progress</span>)
 
 > ○ Some of the images posted on this blog will be reborn as 3D images. The era has finally come when it is possible to recreate 3D images through multiple 2D images through AI algorithms.
 
@@ -465,7 +475,19 @@ An animation of Dr. Stone also showed me a similar idea.
 
 <br>
 
-#### 3-2 Resolution of copyright disputes (<span style="color:green">complete</span>)
+#### 3-3. Image restoration (<span style="color:green">complete</span>)
+
+> ○ If the above discussion is extended further, it may be difficult for some images, regardless of copyright, to have watermarks or unnecessary characters, even though their quality is quite good. In this case, it will be possible to restore the part one wants by utilizing the computer vision models such as ChatGPT.
+
+<br>
+
+<img src="https://user-images.githubusercontent.com/55747737/198066506-50beea1b-b39a-4dea-ba54-ce98bf1b839f.png" alt="drawing" style="width:400px;"/>
+
+<b>Figure 10.</b> Inpainting using DIP 
+
+<br>
+
+#### 3-4. Resolution of copyright disputes (<span style="color:green">complete</span>)
 
 > ○ In addition, the era has come when it is possible to reconstruct the existing image into the style one wants. Through this, it is expected to post a more appropriate image and resolve much of the copyright-related disputes.
 
@@ -473,7 +495,7 @@ An animation of Dr. Stone also showed me a similar idea.
 
 <img src="https://user-images.githubusercontent.com/55747737/198066307-2956c724-2229-415a-a082-ff64b6fc4906.png" alt="drawing" style="width:400px;"/>
 
-<b>Figure 10.</b> Google style transfer
+<b>Figure 11.</b> Google style transfer
 
 <br>
   
@@ -483,29 +505,14 @@ An animation of Dr. Stone also showed me a similar idea.
 
 <img src="https://github.com/JB243/jb243.github.io/assets/55747737/6998f7a4-7e42-4131-b1bd-87d2c2e007f9" alt="drawing" style="width:600px;"/>
 
-<b> Figure 11.</b> Copyright bypass strategy understood by DALL·E
+<b> Figure 12.</b> Copyright bypass strategy understood by DALL·E
 
 <br>
-
-<br>
-
-#### 3-3. Image restoration (<span style="color:green">complete</span>)
-
-> ○ If the above discussion is extended further, it may be difficult for some images, regardless of copyright, to have watermarks or unnecessary characters, even though their quality is quite good. In this case, it will be possible to restore the part one wants by utilizing the computer vision models such as ChatGPT.
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/55747737/198066506-50beea1b-b39a-4dea-ba54-ce98bf1b839f.png" alt="drawing" style="width:400px;"/>
-
-<b>Figure 12.</b> Inpainting using DIP 
-
-<br>
-  
-#### 3-4. Copyright detour strategy through image watermark development (<span style="color:red">not started</span>)
 
 > ○ According to Article 102 Subparagraph 4 of the Copyright Act, "an act of making it possible to know the location of information and communication network works through information search tools" is not considered a copyright infringement. As a result, search engine platforms such as Google and Naver will be able to freely display images from copyright infringement. If I develop a technology that automatically watermarks images by displaying links to the original text of images and downloading them, uploading images to blogs can be free from copyright law.
 
 <br>
+ 
 <br>
 
 ## 4. Initiative 3. Translation project (<span style="color:green">complete</span>)
@@ -710,7 +717,7 @@ An animation of Dr. Stone also showed me a similar idea.
 
 > ○ **Demand side** — Collective intelligence gleaned from Ahrefs and Microsoft Clarity, personal taste, and what the public wants.
 
-> ○ **Supply side** — ChatGPT, Claude Code, third-party AI tools, and my own AI. I plan to build a technical moat by developing both logical reasoning models and statistical models, starting with task-specific models and ultimately aiming for a one-size-fits-all model. I’ll also draw on real-world data, secure infrastructure through strategic partnerships, and develop [intuition](https://jb243.github.io/pages/2431) through personal networking.
+> ○ **Supply side** — ChatGPT, Claude Code, third-party AI tools, and my own AI. I plan to build a technical moat by developing both logical reasoning models and statistical models, starting with task-specific models and ultimately aiming for a one-size-fits-all model. I’ll also draw on [real-world data](https://jb243.github.io/pages/2451), secure infrastructure through strategic partnerships, and develop [intuition](https://jb243.github.io/pages/2431) through personal networking.
 
 > ○ **The invisible hand** — The market and humans-in-the-loop.
 

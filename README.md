@@ -72,31 +72,31 @@ It is a blog that started as a diary in 2007. However, through this blog, I beca
 
 #### Mission 2. Prevention of human cognitive saturation
 
-> ○ The arrival of <span style="color:orange">singularity</span> **:** It is expected that in the next 50 years, the speed at which knowledge accumulates will be faster than the speed at which mankind as a collective wisdom understands it.
+> ○ The arrival of <span style="color:orange">singularity</span>: It is expected that in the next 50 years, the speed at which knowledge accumulates will be faster than the speed at which mankind as a collective wisdom understands it.
 
 >> ○ The timing seems to be earlier by the too early advent of the ChatGPT.
 
-> ○ Information expansion **:** There is still concerns about explosive growth of IT and bio-information.
+> ○ Information expansion: There is still concerns about explosive growth of IT and bio-information.
 
->> ○ Prevention of saturation of IT information **:** Could be resolved by cooperating with the IT industry.
+>> ○ Prevention of saturation of IT information: Could be resolved by cooperating with the IT industry.
 
->> ○ Prevention of saturation of bio-information **:** Could be resolved by cooperating with the research community. A gene-centered system could be built to realize it.
+>> ○ Prevention of saturation of bio-information: Could be resolved by cooperating with the research community. A gene-centered system could be built to realize it.
 
 > ○ How can one person collect all the knowledge of mankind?
 
-> ○ **Answer 1.** <span style="color:purple">Crowd sourcing model</span> **:** A strategy building a business model for collecting and sharing knowledge by the majority.
+> ○ **Answer 1.** <span style="color:purple">Crowd sourcing model</span>: A strategy building a business model for collecting and sharing knowledge by the majority.
 
 >> ○ The most important conclusion people find while studying economic history. The world has always demonstrated [Increasing Returns of Scales](https://jb243.github.io/pages/1654). The increase in population led to irreversible technological development and people's lives became richer. Then, the more knowledge we share, the more people gather, and the more knowledge we gather, the more knowledge we can create.
 
 >> ○ Currently, known business models (BMs) such as Amazon Mechanical Turk, Wikipedia, Github, and Naver Knowledge-in are well known for using this approach.
 
-> ○ **Answer 2.** <span style="color:purple">AI Artificial Intelligence Model</span> **:** An idea of living and evolving letters.
+> ○ **Answer 2.** <span style="color:purple">AI Artificial Intelligence Model</span>: An idea of living and evolving letters.
 
 >> ○ A manuscript is a living and breathing creature. So we have to constantly fill in new ideas into the written.
 
 >> ○ Everyone can write, but not everyone can breathe life into manuscripts. Thus, it may be a new field without competition.
 
-> ○ **Answer 3.** <span style="color:purple">Social media model</span> **:** Building a network in the form of a point organization.
+> ○ **Answer 3.** <span style="color:purple">Social media model</span>: Building a network in the form of a point organization.
 
 >> ○ The business model I think of is a form of branch organization. The vertical class adopted by large companies is not suitable for modern times when individuals' desire for self-realization has become stronger. I am planning a strategy in which one person becomes the center of network by forming a one-to-one private contract rather than a vertical class. This is what I saw and felt at the startup that I was with from the beginning.
 
@@ -118,7 +118,7 @@ It is a blog that started as a diary in 2007. However, through this blog, I beca
  
 > ○ Immediately after the collapse of the ancient Roman Empire, the vast technology possessed by the Roman Empire was lost.
 
-> ○ Humans are always facing extinction scenarios with high probability **:** The lifespan of the earth's civilization is hundreds of years at most...
+> ○ Humans are always facing extinction scenarios with high probability: The lifespan of the earth's civilization is hundreds of years at most...
 
 >> ○ Climate change
 
@@ -152,7 +152,7 @@ An animation of Dr. Stone also showed me a similar idea.
 
 >> ○ In other words, wouldn't it be needed to build an encyclopedia of all things when civilization on an alien planet is being built in hundreds of years?
 
->> ○ It's also related to the SETI project.
+>> ○ Just like the Arecibo Message, the Voyager Golden Record, and the SETI project.
 
 > ○ Or, an attempt to prepare for the possibility of AI hijacking the internet.
 
@@ -190,7 +190,9 @@ An animation of Dr. Stone also showed me a similar idea.
 
 #### Mission 6. An Attempt to Discern Truth from Falsehood
 
-> ○ Because the media can no longer be trusted
+> ○ Because the media can no longer be trusted.
+
+> ○ Because the AI can no longer be trusted.
 
 <br>
 
@@ -198,7 +200,7 @@ An animation of Dr. Stone also showed me a similar idea.
 
 ## 2. Initiative 1. Content acquisition plan (<span style="color:orange">in progress</span>)
 
-#### 2-1. Next Generation Search Engine Project (<span style="color:orange">in progress</span>) **:** <i>[Search Engine](https://jb243.github.io/pages/2245#:~:text=%E2%91%B8-,%EC%84%9C%EC%B9%98%EC%97%94%EC%A7%84,-(search%20engine))</i>, <i>[AI](https://nate9389.tistory.com/1138)</i>
+#### 2-1. Next Generation Search Engine Project (<span style="color:orange">in progress</span>): <i>[Search Engine](https://jb243.github.io/pages/2245#:~:text=%E2%91%B8-,%EC%84%9C%EC%B9%98%EC%97%94%EC%A7%84,-(search%20engine))</i>, <i>[AI](https://nate9389.tistory.com/1138)</i>
 
 > I don't think I can create content for all areas here. This is because **1)** securing expertise that exceeds all experts in each field is almost impossible at the moment, **2)** even if it is possible through artificial intelligence, it is not desirable to threaten existing jobs without fostering new industries, and 3) dealing with all deep concepts can greatly damage beginners' understanding.
 
@@ -272,7 +274,7 @@ An animation of Dr. Stone also showed me a similar idea.
 
 <br>
 
-#### 2-2. AI Data Generation (<span style="color:orange">in progress</span>) **:** <i>[AI](https://nate9389.tistory.com/1138)</i>
+#### 2-2. AI Data Generation (<span style="color:orange">in progress</span>): <i>[AI](https://nate9389.tistory.com/1138)</i>
 
 > ○ Overview
 
@@ -282,11 +284,11 @@ An animation of Dr. Stone also showed me a similar idea.
 
 > ○ **Method 1:** AI-based Database (<span style="color:green">complete</span>)
 
->> ○ **Example 1:** [Biopolymer Library](https://jb243.github.io/pages/1327) **:** Uploading various 3D model information on the frontend.
+>> ○ **Example 1:** [Biopolymer Library](https://jb243.github.io/pages/1327): Uploading various 3D model information on the frontend.
 
 >> ○ **Example 2:** [Translation Project](https://jb243.github.io/#4-initiative-3-translation-project-complete) 
 
->> ○ **Exception:** The writing itself should have a personal touch, so we don’t rely on generative AI to write it. 
+>> ○ **Exception:** Writing should have a human touch, so I write the text myself without relying on generative AI. When I do use generative AI, I share its outputs on GitHub whenever possible.
 
 > ○ **Method 2:** Direct Knowledge Extraction from Knowledge Graphs (<span style="color:green">complete</span>)
 
@@ -308,7 +310,7 @@ An animation of Dr. Stone also showed me a similar idea.
 
 <br>
 
-#### 2-3. Evolving and Living AI (<span style="color:orange">in progress</span>) **:** <i>[Crawling](https://jb243.github.io/pages/366)</i>, <i>[NLP](https://jb243.github.io/pages/325)</i>
+#### 2-3. Evolving and Living AI (<span style="color:orange">in progress</span>): <i>[Crawling](https://jb243.github.io/pages/366)</i>, <i>[NLP](https://jb243.github.io/pages/325)</i>
 
 > ○ Basic idea
 
@@ -320,35 +322,35 @@ An animation of Dr. Stone also showed me a similar idea.
 
 >> ○ Just as living things constantly metabolize and evolve, knowledge must be alive and able to evolve.
 
-> ○ **Method 1.** A model that crawls knowledge on its own (<span style="color:red">not started</span>)
+> ○ **Method 1.** A model that crawls knowledge on its own (<span style="color:orange">in progress</span>)  
 
 >> ○ Premise: The knowledge system has the existing integrity, non-redundancy, unity, and brevity.
 
->>> ○ <span style="color:orange">Integrity</span> **:** The nature of the content without errors.
+>>> ○ <span style="color:orange">Integrity</span>: The nature of the content without errors.
 
->>> ○ <span style="color:orange">Non-redundant</span> **:** Properties that do not overlap more than necessary.
+>>> ○ <span style="color:orange">Non-redundant</span>: Properties that do not overlap more than necessary.
 
->>> ○ <span style="color:orange">Integrity</span> **:** The nature of a vast amount of text being connected to a single flow.
+>>> ○ <span style="color:orange">Integrity</span>: The nature of a vast amount of text being connected to a single flow.
 
->>> ○ <span style="color:orange">Brevity</span> **:** The characteristic of the style being simple without any unnecessities.
+>>> ○ <span style="color:orange">Brevity</span>: The characteristic of the style being simple without any unnecessities.
 
 >> ○ **Step 1.** sentence-by-sentence
 
->> ○ **Step 2.** Summarize only sentences that one can understand oneself **:** Don't ignore them collectively only because they have directive pronouns (e.g., "this", "that", "the").
+>> ○ **Step 2.** Summarize only sentences that one can understand oneself: Don't ignore them collectively only because they have directive pronouns (e.g., "this", "that", "the").
 
 >> ○ **Step 3.** Summarize only sentences about core concepts
 
->> ○ **Step 4.** Allocation of the conccepts by field **:** law, economy, science, etc.
+>> ○ **Step 4.** Allocation of the conccepts by field: law, economy, science, etc.
 
->> ○ **Step 5.** Connect to specific posting in each field **:** Posting is often integrated within each field.
+>> ○ **Step 5.** Connect to specific posting in each field: Posting is often integrated within each field.
 
->> ○ **Step 6.** Connect the specific number of lines in each post **:** Insert the corresponding core knowledge at that point if there is no duplication.
+>> ○ **Step 6.** Connect the specific number of lines in each post: Insert the corresponding core knowledge at that point if there is no duplication.
 
->> ○ Interim conclusion **:** Again, the knowledge system has integrity, non-redundancy, unity, and brevity.
+>> ○ Interim conclusion: Again, the knowledge system has integrity, non-redundancy, unity, and brevity.
 
->> ○ Final conclusion **:** The knowledge system has integrity, non-redundantness, unity, and brevity forever (<span style="color:orange">Mathematical induction</span>)
+>> ○ Final conclusion: The knowledge system has integrity, non-redundantness, unity, and brevity forever (<span style="color:orange">Mathematical induction</span>)
 
->> ○ **The scheme for the model that crawls knowledge on its own** **:** The model of self-crawling knowledge is simply a paradigm of modifying and expanding concepts by biting a tail. I think this method is similar to human cognition. In addition, the backpropagation algorithm, a key principle of deep learning algorithm, should be applied. Based on this insight, I believe that humans use deep learning not only in the sensory systems but also in the central nervous system.
+>> ○ **The scheme for the model that crawls knowledge on its own**: The model of self-crawling knowledge is simply a paradigm of modifying and expanding concepts by biting a tail. I think this method is similar to human cognition. In addition, the backpropagation algorithm, a key principle of deep learning algorithm, should be applied. Based on this insight, I believe that humans use deep learning not only in the sensory systems but also in the central nervous system.
 
 <br>
 
@@ -360,43 +362,27 @@ An animation of Dr. Stone also showed me a similar idea.
 
 >> ○ _In 2026, people started to call it recursive self-improvement, or RSI._
 
-> ○ **Method 2.** An idea to back up postings periodically through crawling ([link](https://jb243.github.io/pages/366)) (<span style="color:green">complete</span>)
+> ○ **Method 2.** “Dumb” AI (<span style="color:orange">in progress</span>)  
 
-> ○ **Method 3.** An idea for LLM-based AI assistant to automatically reflect on foreign language platforms hosted on GitHub as soon as certain posts are newly created or updated (<span style="color:orange">in progress</span>) **:** Refer to the [translation project](#5-initiative-4-publication-project-complete) here. 
+>> ○ I think we’ll also need a “dumb” AI that can communicate with AGI capable of high-level intuition or breaking concepts down into modules. 
 
-> ○ **Method 4.** [Reviewer AI](https://jb243.github.io/pages/366), a model that reviews content for errors and typos using crawling and LLM (<span style="color:orange">in progress</span>)  
+> ○ **Method 3.** An idea to back up postings periodically through crawling ([link](https://jb243.github.io/pages/366)) (<span style="color:green">complete</span>)
 
->> ○ ✅ Find all posts that include "font-size: 14pt;" in the first line of the posting.
+> ○ **Method 4.** An idea for LLM-based AI assistant to automatically reflect on foreign language platforms hosted on GitHub as soon as certain posts are newly created or updated (<span style="color:orange">in progress</span>): Refer to the [translation project](#5-initiative-4-publication-project-complete) here. 
 
->> ○ ✅ Find all posts with typos (e.g., cases where only a single Korean character is present).
-
->> ○ ✅ Find all hyperlinks that need to be updated due to changes in the referenced posts.
-
->> ○ ✅ Find all hyperlinks that link to a posting in general but should link to a more specific part.
-
->> ○ ✅ In code text, find instances where 'white-space: pre' is not present in the style.
-
->> ○ ✅ Find mismatch points between Korean Tistory and English GitHub.
-
->> ○ ✅ Identify a model that periodically points out content errors using ChatGPT API or LLaMa2.
-
->> ○ ✅ Download all images and attachments
-
->> ○ ✅ Find all posts with "[Table of Contents]" in bold
-
->> ○ ✅ Locate unnecessary <footnote> ... </footnote> tags
+> ○ **Method 5.** [Reviewer AI](https://jb243.github.io/pages/366), a model that reviews content for errors and typos using crawling and LLM (<span style="color:orange">in progress</span>)  
  
-> ○ **Method 5.** Overall posting management DB **:** ID, title, content, comments, links, backlinks, recent modifications → Based on LLM, the link between posts can be calculated to secure a hierarchy of the current blog's knowledge system ([ref](https://nate9389.tistory.com/notice/1758#:~:text=xenabrowser.net-,6%2D8.,-%EC%9D%B8%EB%A5%98%20%EC%A7%80%EC%8B%9D%EC%9D%98%20%EC%B2%AD%EC%82%AC%EC%A7%84%EC%9D%84)) (<span style="color:orange">in progress</span>)
+> ○ **Method 6.** Overall posting management DB: ID, title, content, comments, links, backlinks, recent modifications → Based on LLM, the link between posts can be calculated to secure a hierarchy of the current blog's knowledge system ([ref](https://nate9389.tistory.com/notice/1758#:~:text=xenabrowser.net-,6%2D8.,-%EC%9D%B8%EB%A5%98%20%EC%A7%80%EC%8B%9D%EC%9D%98%20%EC%B2%AD%EC%82%AC%EC%A7%84%EC%9D%84)) (<span style="color:orange">in progress</span>)
 
-> ○ **Method 6.** Artificial Intelligence Secretary who manages files with LLM **:** In the future, LLM is expected to develop into such an artificial intelligence secretary-related project. (<span style="color:red">not started</span>)
+> ○ **Method 7.** Artificial Intelligence Secretary who manages files with LLM (<span style="color:green">complete</span>): I used [an LLM agent](https://jb243.github.io/pages/2404) to complete a project involving this kind of AI assistant.
 
 <br>
 
-#### 2-4. Crowd-sourcing (<span style="color:orange">in progress</span>) **:** <i>SNS</i>, <i>[NLP](https://jb243.github.io/pages/325)</i>
+#### 2-4. Crowd-sourcing (<span style="color:orange">in progress</span>): <i>SNS</i>, <i>[NLP](https://jb243.github.io/pages/325)</i>
 
 > ○ Describes another way for individuals to gain strength: how to introduce crowdsourcing to content acquisition.
 
-> ○ **Method 1.** User Behavior Information (<span style="color:green">complete</span>) **:** Implementation possible in the form of videos and heatmaps using [Microsoft's Clarity](https://clarity.microsoft.com/)
+> ○ **Method 1.** User Behavior Information (<span style="color:green">complete</span>): Implementation possible in the form of videos and heatmaps using [Microsoft's Clarity](https://clarity.microsoft.com/)
 
 <br>
 
@@ -529,9 +515,9 @@ An animation of Dr. Stone also showed me a similar idea.
 
 > ○ **Method 1.** Use of Naver Papago (<span style="color:red">rejected</span>)
 
->> ○ The translation of postings can be done through five steps **:** html parsing → preprocessing → Naver Papago interworking → post-processing → simple correction of translation. 
+>> ○ The translation of postings can be done through five steps: html parsing → preprocessing → Naver Papago interworking → post-processing → simple correction of translation. 
 
->> ○ <span style="color:orange">weakness</span> **:** Laborious.
+>> ○ <span style="color:orange">weakness</span>: Laborious.
 
 > ○ **Method 2.** Google Translater API (<span style="color:green">complete</span>)
 
@@ -547,7 +533,7 @@ An animation of Dr. Stone also showed me a similar idea.
 
 > ○ **Method 4.** Python web crawling → Markdown conversion → LLaMa / Qwen  → GitHub commit (<span style="color:orange">in progress</span>)
 
->> ○ <span style="color:green">Advantage</span> **:** It’s installed, so it’s free and has a reproducibility. Enables more efficient fine-tuning. [ollama](https://github.com/ollama/ollama) makes the use of llama2 a lot easier.
+>> ○ <span style="color:green">Advantage</span>: It’s installed, so it’s free and has a reproducibility. Enables more efficient fine-tuning. [ollama](https://github.com/ollama/ollama) makes the use of llama2 a lot easier.
 
 > ○ **Policy 1:** Do not produce overly perfect translations.
 
@@ -671,7 +657,7 @@ An animation of Dr. Stone also showed me a similar idea.
 
 > ○ However, it is a question of which dataset to share.
 
-> ○ Currently, the focus is on biological information data sets such as TCGA and GEO **:** A good example of UCSC Xena.
+> ○ Currently, the focus is on biological information data sets such as TCGA and GEO: A good example of UCSC Xena.
 
 <br>
 

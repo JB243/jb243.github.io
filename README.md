@@ -423,6 +423,15 @@ An animation of Dr. Stone also showed me a similar idea.
 > ○ **Method 5.** Actively Promote Content: Twitter, Tistory Forums, YouTube, Naver Knowledge-in, etc.
 
 <br>
+
+#### 2-5. Collecting Nonverbal Information (<span style="color:orange">in progress</span>)
+
+> ○ I started researching [tacit knowledge](https://jb243.github.io/pages/2431).
+
+> ○ I started to collect audio, olfactory, and physical data.
+
+<br>
+
 <br>
 
 ## 3. Initiative 2. Image generation plan (<span style="color:orange">in progress</span>)

@@ -290,11 +290,11 @@ An animation of Dr. Stone also showed me a similar idea.
 
 >> ○ **Exception:** Writing should have a human touch, so I write the text myself without relying on generative AI. When I do use generative AI, I share its outputs on GitHub whenever possible.
 
-> ○ **Method 2:** Direct Knowledge Extraction from Knowledge Graphs (<span style="color:green">complete</span>)
+> ○ **Method 2:** Automated Hypothesis Generation Model (<span style="color:green">complete</span>)
 
->> ○ The implementation is complete. I plan to share the work once it is published.
+>> ○ Research on extracting knowledge directly from knowledge graphs: Implementation is complete and will be shared upon publication (utilizes [tensor geometry](https://jb243.github.io/pages/1960#2-tensor-geometry)).
 
->> ○ The method uses [tensor geometry](https://jb243.github.io/pages/1960#2-tensor-geometry).
+>> ○ Note: An unconventional ("out-of-the-box") model capable of generating creative ideas may also be needed.
 
 > ○ **Method 3:** Problem Bank AI (<span style="color:green">complete</span>)
 
